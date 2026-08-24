@@ -15,9 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I am a passionate and fanatic learner.
-
-As an app, I regularly update myself.
+I’m a passionate, lifelong learner who constantly updates my skills, just like an app. My journey with GitHub began in 2017 with my very first repository: https://github.com/FanJups/hello-world
 
 I started contributing to Open Source in May 2019, [have a look to my 1st Pull Request 😊 !](https://github.com/societe-generale/arch-unit-maven-plugin/pull/5)
 
