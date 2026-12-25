@@ -25,7 +25,7 @@ Some contributions :
 - [Google's Mug](https://github.com/google/mug/commits?author=FanJups)
 - [Société Générale's ArchUnit Maven Plugin](https://github.com/societe-generale/arch-unit-maven-plugin/commits?author=FanJups) -> Looks like this project is no more public, please check https://central.sonatype.com/artifact/com.societegenerale.commons/arch-unit-build-plugin-core/5.0.1
 - [Société Générale's ArchUnit Build Plugin Core](https://github.com/societe-generale/arch-unit-build-plugin-core/commits?author=FanJups) -> Looks like this project is no more public, please check https://central.sonatype.com/artifact/com.societegenerale.commons/arch-unit-build-plugin-core/5.0.1
-- [Jakarta EE Data](https://github.com/jakartaee/data/pull/213), [JUnit](https://github.com/junit-team/junit5/issues/3569) & [JUnit Pioneer](https://github.com/junit-pioneer/junit-pioneer/commits?author=FanJups) related to a new JUnit Displayname Generator
+- [Jakarta EE Data](https://github.com/jakartaee/data/pull/213), [JUnit](https://github.com/junit-team/junit5/issues/3569) & [JUnit Pioneer](https://github.com/junit-pioneer/junit-pioneer/commits?author=FanJups) related to a new JUnit Displayname Generator I added: [ReplaceCamelCaseAndUnderscoreAndNumber](https://junit-pioneer.org/docs/replace-camelcase-and-underscore-and-number/)
 - [Pi4J, the Java library to control the GPIOs of the Raspberry Pi](https://github.com/Pi4J/pi4j/commits?author=FanJups)
 - [Mercedes-Benz's SecHub](https://github.com/mercedes-benz/sechub/commits?author=FanJups)
 - [Microsoft's Spring Cloud Azure](https://github.com/microsoft/spring-cloud-azure/commits?author=FanJups)
